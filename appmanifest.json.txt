@@ -1,0 +1,10 @@
+{
+	"version": 1,
+	"main": "index.html",
+	"name": "ZombieDuckHunter",
+	"short_name": "ZombieDuckHunter",
+	"icons": [],
+	"start_url": "index.html",
+	"display": "fullscreen",
+	"orientation": "any"
+}
